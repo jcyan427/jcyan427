@@ -11,10 +11,13 @@ Without further ado, some of my work:
 - Collaborative demonstration of the R package naniar, as well as final presented format
 
 
+
 ## Python
 [Heart Rate Regression](https://github.com/jcyan427/Heart_Rate_Regression)
 - Collaborative demonstration of regressions performed on a simulated dataset derived by ChatGPT, as well as analysis of AI process in post
 
+[TrackNet](https://github.com/jcyan427/Tennis-Tracking)
+- Application of TrackNet AI tracking models to two tennis matches, with video results
 
 ## Tableau
 [Cholera Visualization](https://github.com/jcyan427/Cholera)
