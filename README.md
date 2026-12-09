@@ -11,7 +11,7 @@ Without further ado, some of my work:
 - Collaborative demonstration of the R package naniar, as well as final presented format
 
 [Continental Socioeconomics](https://github.com/jcyan427/Continental-Socioeconomics)
-Relating health and wealth metrics in Europe and Asia, with interactivity via RShiny
+- Relating health and wealth metrics in Europe and Asia, with interactivity via RShiny
 
 ## Python
 [Heart Rate Regression](https://github.com/jcyan427/Heart_Rate_Regression)
