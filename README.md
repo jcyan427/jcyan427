@@ -1,16 +1,24 @@
-## Hi there 👋
+## About Me
 
-<!--
-**jcyan427/jcyan427** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, visitor!\
+My name is Jacob Yan, and I am currently a senior at St. Joseph's University studying Data Science.\
+My primary focus has been coding-based data analysis using Python and R.\
+I have also used Alteryx and Excel for data cleaning, as well as Tableau for additional visualizations.\
+Without further ado, some of my work:
 
-Here are some ideas to get you started:
+## R
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+## Python
+
+
+
+
+## Tableau
+
+
+
+I hope to see you again soon!\
+-Jacob
