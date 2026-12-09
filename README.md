@@ -27,4 +27,5 @@ If you would like to contact me about collaborating or another opportunity, plea
 [LinkedIn](https://www.linkedin.com/in/jacobyan427/)
 
 I hope to see you again soon!
-Jacob
+
+-Jacob
