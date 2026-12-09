@@ -22,7 +22,7 @@ Without further ado, some of my work:
 
 
 ## Contact Me
-If you would like to contact me about collaborating or another opportunity, please do!\
+If you would like to contact me about collaborating, a work opportunity, or something you would like to see here, please do!\
 [Gmail](jcyan.427@gmail.com)\
 [LinkedIn](https://www.linkedin.com/in/jacobyan427/)
 
