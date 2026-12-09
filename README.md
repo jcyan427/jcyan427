@@ -18,7 +18,7 @@ Without further ado, some of my work:
 
 ## Tableau
 [Cholera Visualization](https://github.com/jcyan427/Cholera)
-- Combined Heat Map and Bar Chart regarding London's 1854 Cholera outbreak
+- Heat map and bar chart regarding London's 1854 Cholera outbreak
 
 
 ## Contact Me
