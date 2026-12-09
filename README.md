@@ -7,17 +7,18 @@ I have also used Alteryx and Excel for data cleaning, as well as Tableau for add
 Without further ado, some of my work:
 
 ## R
-
-
+[naniar](https://github.com/jcyan427/naniar-demo)
+- Collaborative demonstration of the R package naniar, as well as final presented format
 
 
 ## Python
-
-
+[Heart Rate Regression](https://github.com/jcyan427/Heart_Rate_Regression)
+- Collaborative demonstration of regressions performed on a simulated dataset derived by ChatGPT, as well as analysis of AI process in post
 
 
 ## Tableau
-
+[Cholera Visualization](https://github.com/jcyan427/Cholera)
+- Combined Heat Map and Bar Chart regarding London's 1854 Cholera outbreak
 
 
 ## Contact Me
@@ -26,4 +27,4 @@ If you would like to contact me about collaborating or another opportunity, plea
 [LinkedIn](https://www.linkedin.com/in/jacobyan427/)
 
 I hope to see you again soon!\
--Jacob
+- Jacob
