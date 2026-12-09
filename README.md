@@ -20,5 +20,10 @@ Without further ado, some of my work:
 
 
 
+## Contact Me
+If you would like to contact me about collaborating or some other opportunity, please do!\
+[Gmail](jcyan.427@gmail.com)\
+[LinkedIn](https://www.linkedin.com/in/jacobyan427/)
+
 I hope to see you again soon!\
 -Jacob
