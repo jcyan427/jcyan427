@@ -30,6 +30,7 @@ If you would like to contact me about collaborating, a work opportunity, or some
 [Gmail](jcyan.427@gmail.com)\
 [LinkedIn](https://www.linkedin.com/in/jacobyan427/)
 
+
 I hope to see you again soon!
 
 -Jacob
